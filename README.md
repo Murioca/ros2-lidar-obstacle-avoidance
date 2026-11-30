@@ -10,6 +10,8 @@ Arquitetura em **ROS 2 Jazzy (`rclpy`)** de um robô móvel diferencial de baixo
 ## Colaboração e Créditos
 Projeto desenvolvido no Núcleo de Robótica do IFMA Campus Imperatriz em colaboração com o colega **Gustavo** ([@Porquin13](https://github.com/Porquin13)), que atuou principalmente na lógica de software de desvio de obstáculos, enquanto a construção física/mecânica (estrutura em PETG impressa na Creality K1 via Autodesk Fusion), eletrônica embarcada, integração da ponte serial e parte do código foram realizados por **Samuel Praga Sampaio** ([@Murioca](https://github.com/Murioca)).
 
+- **Repositório colaborativo do colega:** [Porquin13/Robo-Movel-Autonomo-ROS2](https://github.com/Porquin13/Robo-Movel-Autonomo-ROS2)
+
 ## Estrutura
 ```text
 ros2-lidar-obstacle-avoidance/
